@@ -1,0 +1,30 @@
+# Source files (dist is published)
+src/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+.eslintrc*
+.prettierrc*
+
+# Development
+.gitignore
+.git/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+coverage/
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Misc
+*.tsbuildinfo
+.eslintcache
+.DS_Store

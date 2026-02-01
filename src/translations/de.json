@@ -1,0 +1,53 @@
+{
+  "tests": {
+    "title": "Tests",
+    "titleSingular": "Test",
+    "titlePlural": "Tests",
+    "pageTitle": "Tests Seite {pageNumber}",
+    "startButton": "Test starten",
+    "finishButton": "Test beenden",
+    "nextButton": "Weiter",
+    "previousButton": "Zurück",
+    "noQuestionsAvailable": "Keine Fragen verfügbar",
+    "noQuestionsDescription": "Für diesen Test sind keine Fragen verfügbar. Bitte überprüfen Sie, ob der Test korrekt mit einem Zertifikatstyp konfiguriert ist, der zugehörige Fragen hat.",
+    "backToTests": "Zurück zu Tests",
+    "questionsLabel": "Fragen",
+    "minutesLabel": "Minuten",
+    "passMarkLabel": "Bestehensgrenze",
+    "beginTestDescription": "Sie starten gleich einen zeitgesteuerten Test. Sobald Sie beginnen, läuft die Zeit und kann nicht pausiert werden.",
+    "showingRange": "Zeige {start} - {end} von {total} {label}",
+    "showingSingle": "Zeige {start} von {total} {label}",
+    "noResults": "Keine Tests gefunden."
+  },
+  "questions": {
+    "selectOne": "Wählen Sie die beste Antwort",
+    "selectMultiple": "Wählen Sie {count} Antworten",
+    "loading": "Fragen werden geladen..."
+  },
+  "results": {
+    "congratulations": "Herzlichen Glückwunsch!",
+    "keepPracticing": "Weiter üben!",
+    "youPassed": "Sie haben den Test bestanden!",
+    "needToPass": "Sie benötigen {passMark}% zum Bestehen. Versuchen Sie es erneut!",
+    "correct": "Richtig",
+    "incorrect": "Falsch",
+    "unanswered": "Unbeantwortet",
+    "timeTaken": "Benötigte Zeit",
+    "tryAgain": "Erneut versuchen",
+    "backToTests": "Zurück zu Tests",
+    "reviewAnswers": "Ihre Antworten überprüfen",
+    "question": "Frage",
+    "yourAnswer": "Ihre Antwort",
+    "correctAnswer": "Richtig",
+    "explanation": "Erklärung"
+  },
+  "timer": {
+    "timeRemaining": "Verbleibende Zeit"
+  },
+  "modal": {
+    "unansweredTitle": "Unbeantwortete Fragen",
+    "unansweredDescription": "Sie haben {count} unbeantwortete Frage(n). Sind Sie sicher, dass Sie den Test beenden möchten?",
+    "continueTest": "Test fortsetzen",
+    "finishAnyway": "Trotzdem beenden"
+  }
+}

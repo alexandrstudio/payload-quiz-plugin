@@ -1,0 +1,53 @@
+{
+  "tests": {
+    "title": "Tests",
+    "titleSingular": "Test",
+    "titlePlural": "Tests",
+    "pageTitle": "Tests Page {pageNumber}",
+    "startButton": "Begin Test",
+    "finishButton": "Finish Test",
+    "nextButton": "Next",
+    "previousButton": "Previous",
+    "noQuestionsAvailable": "No Questions Available",
+    "noQuestionsDescription": "There are no questions available for this test. Please check that the test is properly configured with a certificate type that has associated questions.",
+    "backToTests": "Back to Tests",
+    "questionsLabel": "Questions",
+    "minutesLabel": "Minutes",
+    "passMarkLabel": "Pass Mark",
+    "beginTestDescription": "You are about to start a timed test. Once you begin, the timer will start and cannot be paused.",
+    "showingRange": "Showing {start} - {end} of {total} {label}",
+    "showingSingle": "Showing {start} of {total} {label}",
+    "noResults": "No tests found."
+  },
+  "questions": {
+    "selectOne": "Select the best answer",
+    "selectMultiple": "Select {count} answers",
+    "loading": "Loading questions..."
+  },
+  "results": {
+    "congratulations": "Congratulations!",
+    "keepPracticing": "Keep Practicing!",
+    "youPassed": "You passed the test!",
+    "needToPass": "You need {passMark}% to pass. Try again!",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "unanswered": "Unanswered",
+    "timeTaken": "Time Taken",
+    "tryAgain": "Try Again",
+    "backToTests": "Back to Tests",
+    "reviewAnswers": "Review Your Answers",
+    "question": "Question",
+    "yourAnswer": "Your answer",
+    "correctAnswer": "Correct",
+    "explanation": "Explanation"
+  },
+  "timer": {
+    "timeRemaining": "Time Remaining"
+  },
+  "modal": {
+    "unansweredTitle": "Unanswered Questions",
+    "unansweredDescription": "You have {count} unanswered question(s). Are you sure you want to finish the test?",
+    "continueTest": "Continue Test",
+    "finishAnyway": "Finish Anyway"
+  }
+}
