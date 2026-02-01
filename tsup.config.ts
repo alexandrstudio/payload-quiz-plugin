@@ -46,4 +46,21 @@ export default defineConfig([
       }
     },
   },
+  // CLI entry
+  {
+    entry: {
+      cli: 'src/cli/index.ts',
+    },
+    format: ['cjs'],
+    dts: false,
+    splitting: false,
+    sourcemap: false,
+    clean: false,
+    shims: true,
+    esbuildOptions(options) {
+      options.banner = {
+        js: '#!/usr/bin/env node',
+      }
+    },
+  },
 ])

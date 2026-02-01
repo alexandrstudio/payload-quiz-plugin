@@ -40,6 +40,30 @@ npm install @payloadcms/plugin-seo
 
 ### 1. Add the Plugin to Payload Config
 
+### 2. Generate Route Templates (Recommended)
+
+After installing the plugin, use the built-in CLI to generate the necessary frontend route files:
+
+```bash
+npx payload-quiz-plugin
+```
+
+The CLI will ask you about your project structure and generate:
+- `/tests/page.tsx` - Tests listing page
+- `/tests/[slug]/page.tsx` - Test detail page
+- `/tests/[slug]/start/page.tsx` - Quiz start page
+- `/tests/[slug]/start/QuizClient.tsx` - Main quiz client component
+- `/tests/[slug]/results/page.tsx` - Results placeholder page
+
+The generator supports:
+- Route groups like `(frontend)`
+- Locale routing like `[locale]`
+- Custom app directory paths
+
+After generation, customize the templates to match your project's styling and components.
+
+### 1. Add the Plugin to Payload Config
+
 ```typescript
 // payload.config.ts
 import { buildConfig } from 'payload'
@@ -61,7 +85,7 @@ export default buildConfig({
 })
 ```
 
-### 2. Create Quiz UI Components
+### 3. Create Quiz UI Components (Manual)
 
 ```tsx
 // app/tests/[slug]/page.tsx
@@ -406,7 +430,11 @@ import type {
 
 ## License
 
-MIT
+This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- **Attribution** — You must give appropriate credit to Alexandr Studio
+- **NonCommercial** — You may not use this for commercial purposes
+- **ShareAlike** — Derivatives must use the same license
 
 ## Contributing
 
