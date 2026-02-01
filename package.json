@@ -1,6 +1,6 @@
 {
   "name": "payload-quiz-plugin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A comprehensive quiz/test system plugin for Payload CMS with multiple choice questions, timed tests, and results tracking",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
