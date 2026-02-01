@@ -273,6 +273,7 @@ quizPlugin({
 ### Server-Side Imports
 
 ```typescript
+// For payload.config.ts and server components
 import {
   quizPlugin,
   getQuizPluginConfig,
@@ -281,12 +282,17 @@ import {
   createCertificateTypesCollection,
   TestsArchiveBlock,
   createTestsArchiveBlock,
+  createTranslator,
+  getTranslations,
 } from 'payload-quiz-plugin'
 ```
 
 ### Client-Side Imports
 
+**IMPORTANT**: All React components with hooks must be imported from `payload-quiz-plugin/client` to ensure proper `"use client"` directive handling.
+
 ```typescript
+// For client components only - do NOT import these from 'payload-quiz-plugin'
 import {
   QuizProvider,
   useQuiz,

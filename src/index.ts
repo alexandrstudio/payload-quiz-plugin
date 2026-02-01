@@ -45,18 +45,7 @@ export { createCertificateTypesCollection } from './collections/CertificateTypes
 export { createQuestionsCollection } from './collections/Questions'
 export { createTestsCollection } from './collections/Tests'
 
-// Re-export client components for convenience (but prefer /client for client components)
-export {
-  QuizProvider,
-  useQuiz,
-  QuizTimer,
-  QuizProgress,
-  QuestionCard,
-  ChoiceOption,
-  QuizResults,
-} from './components/Quiz'
-
-// Component Types
+// Component Types (types only, no runtime code)
 export type {
   QuizQuestion,
   QuizTest,
@@ -68,15 +57,22 @@ export type {
   UserAnswer,
   RichTextData,
   RichTextRenderer,
-} from './components/Quiz'
+} from './components/Quiz/types'
 
-// Utilities
+export type {
+  TestCardProps,
+  TestCardData,
+  TestCardMedia,
+  TestCardMeta,
+  TestCardCertificateType,
+} from './components/TestCard/types'
+
+// Utilities (server-safe only)
 export {
   createTranslator,
   getTranslations,
   hasLocale,
   getAvailableLocales,
-  cn,
 } from './utilities'
 
 // Blocks
@@ -86,12 +82,5 @@ export {
   type TestsArchiveBlockConfig,
 } from './blocks'
 
-// TestCard Component and Types
-export { TestCard } from './components/TestCard'
-export type {
-  TestCardProps,
-  TestCardData,
-  TestCardMedia,
-  TestCardMeta,
-  TestCardCertificateType,
-} from './components/TestCard'
+// NOTE: Client components (QuizProvider, useQuiz, TestCard, etc.) must be imported from
+// 'payload-quiz-plugin/client' to ensure proper "use client" directive handling
