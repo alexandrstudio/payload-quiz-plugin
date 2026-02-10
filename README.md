@@ -2,6 +2,9 @@
 
 A comprehensive quiz and test system plugin for [Payload CMS](https://payloadcms.com) v3. Create timed quizzes with multiple choice questions, automatic grading, and detailed results.
 
+[![npm version](https://img.shields.io/npm/v/payload-quiz-plugin)](https://www.npmjs.com/package/payload-quiz-plugin)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 ## Features
 
 - **Collections**: Questions, Tests, and Certificate Types
@@ -428,6 +431,12 @@ import type {
 } from 'payload-quiz-plugin'
 ```
 
+## Author
+
+**Alexander Sedeke** - [@alexandrstudio](https://alexandr.studio)
+
+Created for [Alexandr Studio](https://alexandr.studio)
+
 ## License
 
 This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
@@ -435,6 +444,13 @@ This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/lic
 - **Attribution** — You must give appropriate credit to Alexandr Studio
 - **NonCommercial** — You may not use this for commercial purposes
 - **ShareAlike** — Derivatives must use the same license
+
+## Support
+
+Need help?
+- 📖 Check the [documentation](https://github.com/alexandrstudio/payload-quiz-plugin/wiki)
+- 🐛 Found a bug? [Open an issue](https://github.com/alexandrstudio/payload-quiz-plugin/issues)
+- 💬 Have questions? [Discussions](https://github.com/alexandrstudio/payload-quiz-plugin/discussions)
 
 ## Contributing
 

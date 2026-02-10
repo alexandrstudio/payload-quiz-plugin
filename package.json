@@ -1,6 +1,6 @@
 {
   "name": "payload-quiz-plugin",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A comprehensive quiz/test system plugin for Payload CMS with multiple choice questions, timed tests, and results tracking",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -43,16 +43,24 @@
     "multiple-choice",
     "assessment"
   ],
-  "author": "Alexandr Studio",
+  "author": {
+    "name": "Alexander Sedeke",
+    "email": "alexander.sedeke@gmail.com",
+    "url": "https://alexandr.studio"
+  },
   "license": "CC-BY-NC-SA-4.0",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git@github.com:alexandrstudio/payload-quiz-plugin.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/alexandrstudio/payload-quiz-plugin/issues"
   },
-  "homepage": "",
+  "homepage": "https://alexandr.studio",
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/alexandrstudio"
+  },
   "peerDependencies": {
     "@payloadcms/richtext-lexical": "^3.0.0",
     "next": ">=14.0.0",
